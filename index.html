@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приглашение на свидание</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+            padding: 20px;
+        }
+        .card {
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+        }
+        h1 { font-size: 24px; }
+        p { font-size: 18px; line-height: 1.5; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>💌 Приглашение</h1>
+        <p>Дорогая, я хочу пригласить тебя на особенное свидание.</p>
+        <p>📅 Дата: 28.11.2026 <br>📍 Место: Москва</p>
+        <p>С любовью ❤️</p>
+    </div>
+    <!-- Подключаем скрипт Telegram (пока не обязателен, но пригодится) -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</body>
+</html>
